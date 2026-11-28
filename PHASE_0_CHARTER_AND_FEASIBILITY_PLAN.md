@@ -6,7 +6,7 @@
 
 **Phase:** 0 of the roadmap in [FOUNDATION_MODEL_DEVELOPMENT_PLAN.md](./FOUNDATION_MODEL_DEVELOPMENT_PLAN.md)
 
-**Status:** Planned; project-specific inputs have not yet been confirmed.
+**Status:** In progress; see the [Phase 0 execution record](./PHASE_0_EXECUTION_RECORD.md) for confirmed inputs, blockers, and next actions.
 
 **Primary outcome:** A decision-ready project charter and feasibility assessment. Phase 1 must not make architecture commitments until Phase 0 has defined the use cases, practical resource envelope, modality priorities, and risk constraints.
 
